@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+.env/
+.DS_Store
+Thumbs.db
+
+# Allow only final output CSV
+!top_50_orders.csv
